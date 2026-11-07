@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Linkedin, Github, Briefcase, Kanban, Languages } from "lucide-react";
+import { Linkedin, Github, Briefcase, Kanban, Languages, Calculator } from "lucide-react";
 import {
   SiReact,
   SiTypescript,
@@ -29,7 +29,14 @@ const App: React.FC = () => {
   }, [i18n, i18n.resolvedLanguage]);
 
   const proyectos: Proyecto[] = [
-
+    {
+      titulo: "Caja Clara",
+      desc: t("projects.cajaclara"),
+      tech: ["React", "MercadoPago API"],
+      linkGithub: "https://github.com/Tomirios2005/La-caja-clara",
+      linkDeployment: "https://lacajaclara.com.ar/",
+      icono: <Calculator size={24} />,
+    },
     {
       titulo: "E-commerce",
       desc: t("projects.ecommerce"),

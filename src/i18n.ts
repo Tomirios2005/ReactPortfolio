@@ -83,6 +83,8 @@ const en = {
   },
   projects: {
     title: "Projects",
+    cajaclara:
+      "Argentine calculator for net salary, aguinaldo, rent, INDEC inflation, and ARCA monotributo. It also covers hourly freelance rates, quotes, and a one-year plan. A one-time Mercado Pago payment unlocks the tool in the browser.",
     ecommerce:
       "React frontend + Supabase or Node.js/Express backend (configurable) for a simple e-commerce demo. Implements product listing, cart, checkout with MercadoPago integration and admin dashboard.",
     prompthub:
@@ -182,6 +184,8 @@ const es = {
   },
   projects: {
     title: "Proyectos",
+    cajaclara:
+      "Calculadora argentina de sueldo neto, aguinaldo, alquiler, inflación del IPC y monotributo de ARCA. También tiene tarifa por hora, presupuestos y un plan del año. El pago es único por Mercado Pago y la herramienta queda en el navegador.",
     ecommerce:
       "Frontend en React y backend configurable (Supabase o Node.js/Express) para un e-commerce. Incluye listado de productos, carrito, checkout con MercadoPago y panel de administración.",
     prompthub:

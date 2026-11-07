@@ -123,6 +123,14 @@ Relacionales, Metodologías Ágiles.
 
 ## Proyectos
 
+**Caja Clara** · React + Mercado Pago
+Calculadora para Argentina: sueldo neto, aguinaldo (SAC), alquiler, inflación con
+IPC del INDEC y categoría de monotributo según ARCA. También tarifa por hora,
+comparación de ofertas, presupuestos y un plan de un año. El pago es único por
+Mercado Pago y la herramienta queda en el navegador. Está publicada.
+→ https://lacajaclara.com.ar/
+→ https://github.com/Tomirios2005/La-caja-clara
+
 **PromptHub** · Java + Spring Boot + React + TypeScript + PostgreSQL + Groq AI
 Plataforma para enviar un prompt a varios LLMs a la vez y comparar respuestas en
 tiempo real. Arquitectura desacoplada, Google OAuth2, JWT.
