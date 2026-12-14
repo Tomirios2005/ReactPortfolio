@@ -1,1 +1,53 @@
 @import "tailwindcss";
+
+html {
+  background-color: #020617; /* slate-950 */
+}
+
+/* Soft drifting aurora blobs behind the network background */
+.aurora {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.35;
+  will-change: transform;
+}
+.aurora-1 {
+  width: 42rem;
+  height: 42rem;
+  top: -12rem;
+  left: -10rem;
+  background: radial-gradient(circle, #7c3aed 0%, transparent 70%);
+  animation: aurora-drift-1 26s ease-in-out infinite alternate;
+}
+.aurora-2 {
+  width: 36rem;
+  height: 36rem;
+  top: 20%;
+  right: -12rem;
+  background: radial-gradient(circle, #2563eb 0%, transparent 70%);
+  animation: aurora-drift-2 32s ease-in-out infinite alternate;
+}
+.aurora-3 {
+  width: 30rem;
+  height: 30rem;
+  bottom: -10rem;
+  left: 30%;
+  background: radial-gradient(circle, #c026d3 0%, transparent 70%);
+  opacity: 0.2;
+  animation: aurora-drift-3 38s ease-in-out infinite alternate;
+}
+
+@keyframes aurora-drift-1 {
+  to { transform: translate(18vw, 14vh) scale(1.15); }
+}
+@keyframes aurora-drift-2 {
+  to { transform: translate(-16vw, 18vh) scale(0.9); }
+}
+@keyframes aurora-drift-3 {
+  to { transform: translate(-12vw, -16vh) scale(1.2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora { animation: none; }
+}

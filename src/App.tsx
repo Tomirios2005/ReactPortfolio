@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { Linkedin, Github, Briefcase, Kanban, Languages, Calculator } from "lucide-react";
+import { MotionConfig, motion, useScroll, useTransform } from "framer-motion";
+import { Linkedin, Github, Briefcase, Kanban, Languages, Calculator, Mail, MapPin, Store } from "lucide-react";
 import {
   SiReact,
   SiTypescript,
@@ -11,8 +11,10 @@ import {
   SiDocker,
   SiAstro,
   SiAngular,
+  SiPython,
 } from "react-icons/si";
 import Header from "./components/header/Header";
+import Background from "./components/background/Background";
 import ProyectoCard from "./components/card/Card";
 import type { Proyecto } from "./types/Index";
 import Chat from "./components/llm/Chat";
@@ -36,6 +38,13 @@ const App: React.FC = () => {
       linkGithub: "https://github.com/Tomirios2005/La-caja-clara",
       linkDeployment: "https://lacajaclara.com.ar/",
       icono: <Calculator size={24} />,
+    },
+    {
+      titulo: "Gestión Pro",
+      desc: t("projects.gestionpro"),
+      tech: ["Python", "Django", "Windows", "POS", "LAN", "MercadoPago API", "WhatsApp"],
+      linkDeployment: "https://lacajaclara.com.ar/gestion-pro",
+      icono: <Store size={24} />,
     },
     {
       titulo: "E-commerce",
@@ -115,6 +124,7 @@ const App: React.FC = () => {
       ),
     },
     { label: "Node.js", icon: <SiNodedotjs size={22} color="#339933" aria-hidden /> },
+    { label: "Python", icon: <SiPython size={22} color="#3776AB" aria-hidden /> },
     { label: "Scrum", icon: <Kanban size={22} color="#7C4DFF" aria-hidden /> },
     { label: t("skills.english"), icon: <Languages size={22} color="#C0392B" aria-hidden /> },
     { label: "Docker", icon: <SiDocker size={22} color="#2496ED" aria-hidden /> },
@@ -148,9 +158,14 @@ const App: React.FC = () => {
     },
   ];
 
-  return (
+  const GITHUB_URL = "https://github.com/tomirios2005";
+  const LINKEDIN_URL = "https://www.linkedin.com/in/tomas-rios-abab09217";
+  const EMAIL = "tomirios2005@gmail.com";
 
-    <div className="bg-slate-950 text-white min-h-screen selection:bg-purple-500/30 overflow-x-hidden">
+  return (
+    <MotionConfig reducedMotion="user">
+    <div className="relative isolate text-white min-h-screen selection:bg-purple-500/30 overflow-x-hidden">
+      <Background />
       <Header />
 
       {/* HERO SECTION */}
@@ -162,6 +177,13 @@ const App: React.FC = () => {
           style={{ y: yHero, opacity: opacityHero }}
           className="text-center z-10 px-6"
         >
+          <div className="inline-flex items-center gap-2 mb-6 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-1.5 text-sm text-emerald-300">
+            <span className="relative flex h-2 w-2" aria-hidden>
+              <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 motion-safe:animate-ping" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+            </span>
+            {t("hero.available")}
+          </div>
           <h1 className="text-5xl md:text-7xl font-black mb-4 tracking-tight">
             TOMÁS{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-500">
@@ -170,6 +192,9 @@ const App: React.FC = () => {
           </h1>
           <p className="text-base md:text-lg text-purple-300 font-medium mb-3 max-w-2xl mx-auto">
             {t("hero.role")}
+          </p>
+          <p className="flex items-center justify-center gap-1.5 text-sm text-slate-400 mb-6">
+            <MapPin size={14} aria-hidden /> Tandil, Argentina
           </p>
           <p className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light mb-8">
             {t("hero.lead")}
@@ -186,9 +211,10 @@ const App: React.FC = () => {
               {t("hero.viewProjects")}
             </button>
             <a
-              href="mailto:tomirios2005@gmail.com"
-              className="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 transition-all font-semibold border border-slate-700"
+              href={`mailto:${EMAIL}`}
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 transition-all font-semibold border border-slate-700"
             >
+              <Mail size={18} aria-hidden />
               {t("hero.contact")}
             </a>
             {/* <a
@@ -200,13 +226,20 @@ const App: React.FC = () => {
               Download CV
             </a> */}
           </div>
+          <div className="flex justify-center gap-4 mt-6">
+            <a href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="GitHub" className="p-2.5 rounded-full border border-slate-800 bg-slate-900/60 text-slate-300 hover:text-white hover:border-purple-500/60 transition-colors">
+              <Github size={20} aria-hidden />
+            </a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="p-2.5 rounded-full border border-slate-800 bg-slate-900/60 text-slate-300 hover:text-white hover:border-purple-500/60 transition-colors">
+              <Linkedin size={20} aria-hidden />
+            </a>
+          </div>
         </motion.div>
-        <div className="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(#4f46e5_1px,transparent_1px)] [background-size:20px_20px]"></div>
       </section>
       <Chat />
 
       {/* ABOUT ME */}
-      <section id="about" className="py-16 max-w-6xl mx-auto px-6">
+      <section id="about" className="scroll-mt-20 py-16 max-w-6xl mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-10">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -224,11 +257,11 @@ const App: React.FC = () => {
               {t("about.p3")}
             </p>
           </motion.div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 content-start">
             {skills.map(({ label, icon }) => (
               <div
                 key={label}
-                className="flex flex-col items-center justify-center gap-2.5 py-4 px-2 bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl text-center text-sm font-medium transition-colors cursor-default"
+                className="flex flex-col items-center justify-center gap-2.5 py-4 px-2 bg-slate-900/60 backdrop-blur-md border border-slate-800/80 hover:border-slate-600 rounded-xl text-center text-sm font-medium transition-colors cursor-default"
               >
                 {icon}
                 <span>{label}</span>
@@ -239,14 +272,14 @@ const App: React.FC = () => {
       </section>
 
       {/* EXPERIENCE */}
-      <section id="experience" className="py-16 bg-slate-900/20">
+      <section id="experience" className="scroll-mt-20 py-16">
         <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-4xl font-bold mb-12 text-center">{t("experience.title")}</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {experiencia.map((job) => (
               <div
                 key={job.rol + job.lugar}
-                className="bg-slate-900 border border-slate-800 rounded-2xl p-6"
+                className="bg-slate-900/60 backdrop-blur-md border border-slate-800/80 rounded-2xl p-6"
               >
                 <div className="flex items-center gap-3 mb-3 text-purple-400">
                   <Briefcase size={18} />
@@ -261,13 +294,13 @@ const App: React.FC = () => {
             ))}
           </div>
           <div className="mt-8 grid md:grid-cols-2 gap-6 text-slate-400">
-            <div className="bg-slate-950 border border-slate-800 rounded-2xl p-6">
+            <div className="bg-slate-900/60 backdrop-blur-md border border-slate-800/80 rounded-2xl p-6">
               <h3 className="text-white font-bold mb-3">{t("education.title")}</h3>
               <p className="text-white">TUDAI — UNICEN, Tandil</p>
               <p className="text-sm mb-2">{t("education.when")}</p>
               <p className="text-sm">{t("education.detail")}</p>
             </div>
-            <div className="bg-slate-950 border border-slate-800 rounded-2xl p-6">
+            <div className="bg-slate-900/60 backdrop-blur-md border border-slate-800/80 rounded-2xl p-6">
               <h3 className="text-white font-bold mb-3">{t("certs.title")}</h3>
               <ul className="text-sm space-y-2">
                 <li>{t("certs.pilot")}</li>
@@ -281,12 +314,13 @@ const App: React.FC = () => {
       </section>
 
       {/* PROJECTS */}
-      <section id="proyectos" className="py-16 bg-slate-900/20">
+      <section id="proyectos" className="scroll-mt-20 py-16">
         <div className="max-w-6xl mx-auto px-6">
-          <h2 className="text-4xl font-bold mb-12 text-center">{t("projects.title")}</h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            {proyectos.map((p, i) => (
-              <ProyectoCard key={i} proyecto={p} />
+          <h2 className="text-4xl font-bold mb-3 text-center">{t("projects.title")}</h2>
+          <p className="text-slate-400 text-center max-w-2xl mx-auto mb-12">{t("projects.subtitle")}</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+            {proyectos.map((p) => (
+              <ProyectoCard key={p.titulo} proyecto={p} />
             ))}
           </div>
         </div>
@@ -294,37 +328,45 @@ const App: React.FC = () => {
 
       {/* FOOTER */}
 
-      <footer className="py-10 text-center border-t border-slate-900">
-        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-4 items-center text-sm text-slate-400">
-          <div className="md:text-left">
-            {t("footer.rights", { year: new Date().getFullYear() })}
-          </div>
-          <div className="text-center">
-            Email:{" "}
+      <footer className="pt-16 pb-10 border-t border-slate-900">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="text-center mb-10">
+            <p className="text-2xl font-bold mb-4">{t("footer.cta")}</p>
             <a
-              href="mailto:tomirios2005@gmail.com"
-              className="text-purple-400 hover:text-purple-300"
+              href={`mailto:${EMAIL}`}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-500 hover:bg-purple-400 transition-all font-semibold"
             >
-              tomirios2005@gmail.com
+              <Mail size={18} aria-hidden />
+              {EMAIL}
             </a>
           </div>
-          <div className="flex justify-center md:justify-end gap-3">
-            <a
-              href="https://github.com/tomirios2005"
-              className="bg-slate-900 p-2 rounded-full hover:text-purple-500 transition-all border border-slate-800"
-            >
-              <Github size={20} />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/tomas-rios-abab09217"
-              className="bg-slate-900 p-2 rounded-full hover:text-purple-500 transition-all border border-slate-800"
-            >
-              <Linkedin size={20} />
-            </a>
+          <div className="flex flex-col md:flex-row gap-4 items-center justify-between text-sm text-slate-400">
+            <div>{t("footer.rights", { year: new Date().getFullYear() })}</div>
+            <div className="flex gap-3">
+              <a
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+                className="bg-slate-900 p-2 rounded-full hover:text-purple-500 transition-all border border-slate-800"
+              >
+                <Github size={20} aria-hidden />
+              </a>
+              <a
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="bg-slate-900 p-2 rounded-full hover:text-purple-500 transition-all border border-slate-800"
+              >
+                <Linkedin size={20} aria-hidden />
+              </a>
+            </div>
           </div>
         </div>
       </footer>
     </div>
+    </MotionConfig>
   );
 };
 

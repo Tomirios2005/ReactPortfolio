@@ -56,9 +56,9 @@ const Header: React.FC = () => {
     >
       <div className="max-w-6xl mx-auto px-6 flex justify-between items-center  ">
         {/* Logo / Nombre */}
-        <div className="text-xl font-bold text-white tracking-tighter">
+        <a href="#home" className="text-xl font-bold text-white tracking-tighter">
           TOMAS<span className="text-purple-500">RIOS</span>
-        </div>
+        </a>
 
         {/* Desktop Nav */}
         <nav className="hidden lg:flex items-center gap-5">
@@ -85,6 +85,7 @@ const Header: React.FC = () => {
             className="lg:hidden text-white"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isMenuOpen}
           >
             {isMenuOpen ? <X /> : <Menu />}
           </button>
@@ -93,13 +94,15 @@ const Header: React.FC = () => {
 
       {/* Mobile Nav Dropdown */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-slate-900 border-t border-slate-800 animate-in slide-in-from-top duration-300">
+        <div className="lg:hidden bg-slate-900 border-t border-slate-800">
           <nav className="flex flex-col p-6 gap-4">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="flex items-center gap-4 text-slate-300 text-lg"
+                target={link.href.startsWith('http') ? '_blank' : undefined}
+                rel={link.href.startsWith('http') ? 'noreferrer' : undefined}
+                className="flex items-center gap-4 text-slate-300 hover:text-white text-lg"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {link.icon}

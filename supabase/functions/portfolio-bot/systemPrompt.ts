@@ -110,8 +110,8 @@ Relacionales, Metodologías Ágiles.
 
 ## Stack técnico
 
-- **Lenguajes:** Java, TypeScript, JavaScript (ES6+), PHP, Lua, SQL
-- **Backend:** Spring Boot, Node.js, Express, REST APIs, JWT, OAuth2
+- **Lenguajes:** Java, TypeScript, JavaScript (ES6+), Python, PHP, Lua, SQL
+- **Backend:** Spring Boot, Django, Node.js, Express, REST APIs, JWT, OAuth2
 - **Frontend:** React, TypeScript, Angular, Astro, Vite, HTML5, CSS3
 - **Bases de datos:** PostgreSQL, MySQL, MongoDB, Supabase, Prisma
 - **Cloud / Deploy:** Vercel, Render, Docker, GitHub Pages, Git/GitHub
@@ -130,6 +130,14 @@ comparación de ofertas, presupuestos y un plan de un año. El pago es único po
 Mercado Pago y la herramienta queda en el navegador. Está publicada.
 → https://lacajaclara.com.ar/
 → https://github.com/Tomirios2005/La-caja-clara
+
+**Gestión Pro** · Python + Django · Software de escritorio para Windows + Mercado Pago
+Punto de venta: productos, stock, ventas con escáner y tickets numerados, y varias
+cajas en red sobre la misma base. Vende por unidad o por peso, usuarios master y
+cajeros, copias de seguridad, asistente opcional por WhatsApp y sigue funcionando
+siete días sin internet. Licencia paga por Mercado Pago, con 15 días de prueba
+gratis. Se vende desde Caja Clara. Código cerrado.
+→ https://lacajaclara.com.ar/gestion-pro
 
 **PromptHub** · Java + Spring Boot + React + TypeScript + PostgreSQL + Groq AI
 Plataforma para enviar un prompt a varios LLMs a la vez y comparar respuestas en

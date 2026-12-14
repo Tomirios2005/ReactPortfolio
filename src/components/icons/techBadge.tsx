@@ -1,8 +1,10 @@
 import type { IconType } from "react-icons";
 import { Code } from "lucide-react";
+import { FaWindows } from "react-icons/fa";
 import {
   SiAngular,
   SiAstro,
+  SiDjango,
   SiDocker,
   SiExpress,
   SiFigma,
@@ -13,6 +15,8 @@ import {
   SiMysql,
   SiNodedotjs,
   SiOpenjdk,
+  SiPython,
+  SiWhatsapp,
   SiPostgresql,
   SiReact,
   SiSpringboot,
@@ -28,6 +32,10 @@ export function techBadgeIcon(tech: string) {
   const name = tech.toLowerCase();
   if (name.includes("react")) return badge(SiReact, "#61DAFB");
   if (name.includes("typescript")) return badge(SiTypescript, "#3178C6");
+  if (name.includes("django")) return badge(SiDjango, "#44B78B");
+  if (name.includes("python")) return badge(SiPython, "#3776AB");
+  if (name.includes("windows")) return badge(FaWindows, "#0078D4");
+  if (name.includes("whatsapp")) return badge(SiWhatsapp, "#25D366");
   if (name.includes("javascript")) return badge(SiJavascript, "#F7DF1E");
   if (name.includes("spring")) return badge(SiSpringboot, "#6DB33F");
   if (name.includes("java")) return badge(SiOpenjdk, "#ED8B00");

@@ -14,6 +14,7 @@ const en = {
     lead: "Web developer at Alpha Efficiency, based in Tandil. I ship React and TypeScript interfaces on top of REST APIs, and I have hands-on experience evaluating and training LLMs.",
     viewProjects: "View Projects",
     contact: "Contact Me",
+    available: "Open to new opportunities",
   },
   chat: {
     kicker: "AI Assistant",
@@ -30,6 +31,12 @@ const en = {
     empty: "Your response will appear here after submitting the question.",
     error:
       "Sorry, I couldn't reach Tomás's assistant. Try again in a moment.",
+    suggestions: [
+      "What is his main tech stack?",
+      "Which project best shows his backend skills?",
+      "What experience does he have with AI?",
+      "Is he available to work remotely?",
+    ],
   },
   about: {
     title: "About me",
@@ -83,8 +90,15 @@ const en = {
   },
   projects: {
     title: "Projects",
+    subtitle: "A selection of things I've built, from paid products to university work.",
+    live: "Live",
+    code: "Code",
+    demo: "Live demo",
+    stack: "Tech stack",
     cajaclara:
       "Argentine calculator for net salary, aguinaldo, rent, INDEC inflation, and ARCA monotributo. It also covers hourly freelance rates, quotes, and a one-year plan. A one-time Mercado Pago payment unlocks the tool in the browser.",
+    gestionpro:
+      "Point-of-sale software for Windows: products, stock, barcode sales, and several checkouts on the local network sharing one database. Sells by unit or weight, has cashier and admin roles, backups, an optional WhatsApp assistant, and keeps working offline for seven days. Licensed through Mercado Pago, with a 15-day free trial.",
     ecommerce:
       "React frontend + Supabase or Node.js/Express backend (configurable) for a simple e-commerce demo. Implements product listing, cart, checkout with MercadoPago integration and admin dashboard.",
     prompthub:
@@ -100,6 +114,7 @@ const en = {
   },
   footer: {
     rights: "© {{year}} Tomás Ríos. All rights reserved.",
+    cta: "Got a project or a role in mind? Let's talk.",
   },
 };
 
@@ -115,6 +130,7 @@ const es = {
     lead: "Desarrollador web en Alpha Efficiency, desde Tandil. Armo interfaces en React y TypeScript sobre APIs REST, y tengo experiencia evaluando y entrenando LLMs.",
     viewProjects: "Ver proyectos",
     contact: "Contactame",
+    available: "Abierto a nuevas oportunidades",
   },
   chat: {
     kicker: "Asistente",
@@ -131,6 +147,12 @@ const es = {
     empty: "La respuesta va a aparecer acá después de enviar la pregunta.",
     error:
       "Disculpá, no pude conectar con el asistente de Tomás. Volvé a intentar en un rato.",
+    suggestions: [
+      "¿Cuál es su stack principal?",
+      "¿Qué proyecto muestra mejor su backend?",
+      "¿Qué experiencia tiene con IA?",
+      "¿Está disponible para trabajo remoto?",
+    ],
   },
   about: {
     title: "Sobre mí",
@@ -184,8 +206,15 @@ const es = {
   },
   projects: {
     title: "Proyectos",
+    subtitle: "Una selección de lo que construí, desde productos pagos hasta trabajos de la facultad.",
+    live: "Online",
+    code: "Código",
+    demo: "Ver demo",
+    stack: "Tecnologías",
     cajaclara:
       "Calculadora argentina de sueldo neto, aguinaldo, alquiler, inflación del IPC y monotributo de ARCA. También tiene tarifa por hora, presupuestos y un plan del año. El pago es único por Mercado Pago y la herramienta queda en el navegador.",
+    gestionpro:
+      "Punto de venta para Windows: productos, stock, ventas con escáner y varias cajas en red sobre la misma base. Vende por unidad o por peso, tiene usuarios master y cajeros, copias de seguridad, asistente opcional por WhatsApp y sigue funcionando siete días sin internet. Licencia por Mercado Pago, con 15 días de prueba gratis.",
     ecommerce:
       "Frontend en React y backend configurable (Supabase o Node.js/Express) para un e-commerce. Incluye listado de productos, carrito, checkout con MercadoPago y panel de administración.",
     prompthub:
@@ -201,6 +230,7 @@ const es = {
   },
   footer: {
     rights: "© {{year}} Tomás Ríos. Todos los derechos reservados.",
+    cta: "¿Tenés un proyecto o un puesto en mente? Hablemos.",
   },
 };
 
