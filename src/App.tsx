@@ -159,7 +159,7 @@ const App: React.FC = () => {
   ];
 
   const GITHUB_URL = "https://github.com/tomirios2005";
-  const LINKEDIN_URL = "https://www.linkedin.com/in/tomas-rios-abab09217";
+  const LINKEDIN_URL = "https://www.linkedin.com/in/tomas-rios-dev";
   const EMAIL = "tomirios2005@gmail.com";
 
   return (

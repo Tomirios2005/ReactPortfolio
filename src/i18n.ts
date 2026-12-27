@@ -11,7 +11,7 @@ const en = {
   },
   hero: {
     role: "Full Stack Developer | React · TypeScript · Node.js · Java · Spring Boot",
-    lead: "Web developer at Alpha Efficiency, based in Tandil. I ship React and TypeScript interfaces on top of REST APIs, and I have hands-on experience evaluating and training LLMs.",
+    lead: "Full stack developer based in Tandil. I ship React and TypeScript interfaces on top of REST APIs, I built and launched my own point-of-sale software, and I have hands-on experience evaluating and training LLMs.",
     viewProjects: "View Projects",
     contact: "Contact Me",
     available: "Open to new opportunities",
@@ -41,7 +41,7 @@ const en = {
   about: {
     title: "About me",
     p1: "I'm a full stack developer in Tandil, Argentina. I build applications end to end: REST APIs and relational data (PostgreSQL, MySQL) through to interactive interfaces in React and TypeScript. I work in Agile/Scrum and check quality with JUnit, TestNG, and Postman.",
-    p2: "Since July 2026 I've been a web developer at Alpha Efficiency, a Chicago-based digital agency, working remotely. Before that I trained and reviewed large language models at Outlier and Mercor: prompt-response datasets, evaluation rubrics, and quality review of model outputs in Spanish.",
+    p2: "From July to October 2026 I worked remotely as a web developer at Alpha Efficiency, a Chicago-based digital agency. Before that I trained and reviewed large language models at Outlier and Mercor: prompt-response datasets, evaluation rubrics, and quality review of model outputs in Spanish.",
     p3: "I finished the Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI) at UNICEN. Native Spanish, English C1 (EF SET 74/100). I also hold a private pilot license (ANAC, 2025).",
   },
   skills: {
@@ -51,9 +51,9 @@ const en = {
     title: "Experience",
     alpha: {
       role: "Web Developer",
-      when: "Jul 2026 — Present · Remote",
+      when: "Jul 2026 — Oct 2026 · Remote",
       detail:
-        "Engineering role at a Chicago-based digital agency. I build and maintain web products while working remotely from Tandil.",
+        "Engineering role at a Chicago-based digital agency. I built and maintained web products while working remotely from Tandil.",
     },
     outlier: {
       role: "AI Trainer",
@@ -127,7 +127,7 @@ const es = {
   },
   hero: {
     role: "Desarrollador Full Stack | React · TypeScript · Node.js · Java · Spring Boot",
-    lead: "Desarrollador web en Alpha Efficiency, desde Tandil. Armo interfaces en React y TypeScript sobre APIs REST, y tengo experiencia evaluando y entrenando LLMs.",
+    lead: "Desarrollador full stack, desde Tandil. Armo interfaces en React y TypeScript sobre APIs REST, desarrollé y lancé mi propio software de punto de venta, y tengo experiencia evaluando y entrenando LLMs.",
     viewProjects: "Ver proyectos",
     contact: "Contactame",
     available: "Abierto a nuevas oportunidades",
@@ -157,7 +157,7 @@ const es = {
   about: {
     title: "Sobre mí",
     p1: "Soy desarrollador full stack en Tandil, Argentina. Construyo aplicaciones de punta a punta: APIs REST y datos relacionales (PostgreSQL, MySQL) hasta interfaces en React y TypeScript. Trabajo con Agile/Scrum y cuido la calidad con JUnit, TestNG y Postman.",
-    p2: "Desde julio de 2026 soy desarrollador web en Alpha Efficiency, una agencia digital de Chicago, en modalidad remota. Antes entrené y evalué modelos de lenguaje en Outlier y Mercor: datasets de prompt y respuesta, rúbricas de evaluación y revisión de calidad de salidas en español.",
+    p2: "Entre julio y octubre de 2026 trabajé en remoto como desarrollador web en Alpha Efficiency, una agencia digital de Chicago. Antes entrené y evalué modelos de lenguaje en Outlier y Mercor: datasets de prompt y respuesta, rúbricas de evaluación y revisión de calidad de salidas en español.",
     p3: "Terminé la Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI) en la UNICEN. Español nativo, inglés C1 (EF SET 74/100). También tengo licencia de piloto privado (ANAC, 2025).",
   },
   skills: {
@@ -167,9 +167,9 @@ const es = {
     title: "Experiencia",
     alpha: {
       role: "Desarrollador web",
-      when: "Jul 2026 — Actualidad · Remoto",
+      when: "Jul 2026 — Oct 2026 · Remoto",
       detail:
-        "Rol de ingeniería en una agencia digital con sede en Chicago. Desarrollo y mantengo productos web trabajando en remoto desde Tandil.",
+        "Rol de ingeniería en una agencia digital con sede en Chicago. Desarrollé y mantuve productos web trabajando en remoto desde Tandil.",
     },
     outlier: {
       role: "Entrenador de IA",

@@ -1,73 +1,53 @@
-# React + TypeScript + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio, in English and Spanish, with an AI assistant that answers recruiters' questions about my profile.
 
-Currently, two official plugins are available:
+**Live:** https://tomirios2005.github.io/ReactPortfolio/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **AI assistant:** a chat that answers from my profile. A Supabase Edge Function calls the Groq API, so the API key never reaches the browser
+- **Question log:** each question is saved to PostgreSQL in a table protected with row level security, and I get an email for each one
+- **Two languages:** English and Spanish with i18next, detected from the browser
+- **Animations:** scroll and entry effects with Framer Motion
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, i18next
+- **Backend:** Supabase Edge Functions (Deno), PostgreSQL, Groq API, Resend
+- **Hosting:** GitHub Pages
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Run it locally
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/Tomirios2005/ReactPortfolio.git
+cd ReactPortfolio
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The assistant uses the deployed Edge Function. To run your own copy, set `GROQ_API_KEY` (required) and `RESEND_API_KEY` (email notices) as Supabase secrets, and change the function URL in `src/components/llm/Chat.tsx`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Project structure
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+src/
+├── components/
+│   ├── llm/          # AI assistant chat
+│   ├── card/         # Project cards
+│   ├── header/       # Navigation and language switch
+│   └── background/
+├── i18n.ts           # English and Spanish texts
+└── App.tsx
+supabase/
+├── functions/portfolio-bot/   # Edge Function and its system prompt
+└── migrations/                # chat_logs table
+```
+
+## Deploy
+
+```bash
+npm run deploy
+```
+
+This builds the site and publishes it to the `gh-pages` branch.

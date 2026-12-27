@@ -26,7 +26,7 @@ const Header: React.FC = () => {
     { name: t('nav.experience'), href: '#experience', icon: <Briefcase size={18} /> },
     { name: t('nav.projects'), href: '#proyectos', icon: <Folder size={18} /> },
     { name: 'GitHub', href: 'https://github.com/tomirios2005', icon: <Github size={18} /> },
-    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/tomas-rios-abab09217', icon: <Linkedin size={18} /> },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/tomas-rios-dev', icon: <Linkedin size={18} /> },
   ];
 
   const languageSwitch = (
