@@ -11,7 +11,7 @@ const en = {
   },
   hero: {
     role: "Full Stack Developer | React · TypeScript · Node.js · Java · Spring Boot",
-    lead: "Full stack developer based in Tandil. I ship React and TypeScript interfaces on top of REST APIs, I built and launched my own point-of-sale software, and I have hands-on experience evaluating and training LLMs.",
+    lead: "Full stack developer based in Tandil. I ship React and TypeScript interfaces on top of REST APIs, and I have hands-on experience evaluating and training LLMs.",
     viewProjects: "View Projects",
     contact: "Contact Me",
     available: "Open to new opportunities",
@@ -127,7 +127,7 @@ const es = {
   },
   hero: {
     role: "Desarrollador Full Stack | React · TypeScript · Node.js · Java · Spring Boot",
-    lead: "Desarrollador full stack, desde Tandil. Armo interfaces en React y TypeScript sobre APIs REST, desarrollé y lancé mi propio software de punto de venta, y tengo experiencia evaluando y entrenando LLMs.",
+    lead: "Desarrollador full stack, desde Tandil. Armo interfaces en React y TypeScript sobre APIs REST, y tengo experiencia evaluando y entrenando LLMs.",
     viewProjects: "Ver proyectos",
     contact: "Contactame",
     available: "Abierto a nuevas oportunidades",
